@@ -1,0 +1,2 @@
+IUOSFDA is an image recognition challenge themed around simple sketch landscapes. This app is designed to hone our discernment and observation skills. It is simple and easy to operate, suitable for people of all ages. It can both exercise your abilities and bring you fun. First, choose a difficulty mode. In the challenge, you need to remember the real images we provide, and find them among a pile of landscape sketches before the countdown ends. Only the ones we provide are real. Give it a try!
+# **EMAIL:[kSFSDFwbslsbxop@icloud.com](mailto:kSFSDFwbslsbxop@icloud.com)**
